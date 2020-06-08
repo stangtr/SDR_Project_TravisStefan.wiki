@@ -30,7 +30,6 @@ LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/lt
      2. For 5.1uH: 36 turns using T50-6,  41 turns using T37-6
 
 
-
         1. Test for shorts after adding each component! (power to ground)
         2. Test component current draws as adding things.
 6. Solder Attenuator
@@ -41,12 +40,12 @@ LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/lt
 8. Solder SMA connector
 9. Wind wire on BPF inductor toroids
 10. Solder bandpass filter
-    1. Test BPF (50 resistor on output)
+    1. Test BPF (50 ohm resistor on output)
     2. Test GND_2.5 (is the offset half of 4.3V approx.?)
 11. Solder Arduino headers
 12. Solder 4.3V smoothing components
     1. Test smoothing capabilities (little or no wave on output voltage?)
-    2. 50 resistor on output for load
+    2. 50 ohm resistor on output for load
 13. Solder ICs and transistor (Be mindful of orientation!)
     1. Solder oscillator
         1. Test operation/communication with Arduino
