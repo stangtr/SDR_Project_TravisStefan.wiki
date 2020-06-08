@@ -20,7 +20,7 @@ Using a transistor, resistor, and a capacitor we can mimic a super capacitor (wi
 The reason we used instrumentation amplifiers because they have a low input current draw which doesn't attenuate the input signal. This means that we can have a smaller input signal from the antenna, which is ideal for using an antenna to pick up a signal to input to the board.
 
 ### Multiplexer
-The multiplexer needs to be able to switch fast enough (your highest frequency divided by 4). It also need to be able to work as a de-multiplexer. Generally, this means that you need a multiplexer with analog instead of digital switching. The multiplexer switching is controlled by the output signals of the D Flip-Flop divide-by-4 circuit.
+The multiplexer needs to be able to switch fast enough. It also need to be able to work as a demultiplexer. Generally, this means that you need a multiplexer with analog instead of digital switching. The multiplexer switching is controlled by the output signals of the D Flip-Flop divide-by-4 circuit, I_LO and Q_LO.
 
 ### D Flip-Flop Divide-by-4 Circuit
 
