@@ -18,11 +18,11 @@ Simulations:
 LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
 
 # Board Bring Up and Testing
-* Download test program for frequency control with Arduino
-* Test Arduino controls (using testing program)
-*    Flash program first
-*    Make sure IDE is working
-* Understand oscilloscope operation
+1. Download test program for frequency control with Arduino
+2. Test Arduino controls (using testing program)
+i.   Flash program first
+ii.  Make sure IDE is working
+3. Understand oscilloscope operation
 * Test USB soundcard mic input
 * Figure out number of turns on toroids for inductors
 *    For 6.2uH: 39 turns using T50-6,  45 turns using T37-6
