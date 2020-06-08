@@ -30,6 +30,7 @@ LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/lt
      2. For 5.1uH: 36 turns using T50-6,  41 turns using T37-6
 
 
+
         1. Test for shorts after adding each component! (power to ground)
         2. Test component current draws as adding things.
 6. Solder Attenuator
