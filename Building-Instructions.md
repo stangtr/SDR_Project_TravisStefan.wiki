@@ -21,8 +21,8 @@ LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/lt
 
 1. Download test program for frequency control with Arduino
 2. Test Arduino controls (using testing program)
-    i.   Flash program first
-    ii.  Make sure IDE is working
+    1.  Flash program first
+    2.  Make sure IDE is working
 3. Understand oscilloscope operation
 * Test USB soundcard mic input
 * Figure out number of turns on toroids for inductors
