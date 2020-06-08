@@ -9,5 +9,5 @@ The control section is composed of the Arduino communicating with Quisk through 
 
 
 # Schematic and Design Choices
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/ReceiverSchematic.png]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/NewReceiver.png]]
 
