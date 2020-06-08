@@ -9,10 +9,10 @@ The arduino will need to be flashed with the files found inside the openradio_qu
 
 Optionally if you want to mess around with the schematic and pcb or the simulations install the following software.
 
-Simulations:
-
-LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
-
 Schematic and PCB:
 
 KiCad: https://kicad-pcb.org/
+
+Simulations:
+
+LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
