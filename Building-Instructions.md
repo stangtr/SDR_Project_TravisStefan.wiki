@@ -5,7 +5,7 @@ Python: https://www.python.org/download/releases/3.0/
 
 Quisk: https://pypi.org/project/quisk/
 
-The arduino will need to be flashed with the files found inside the openradio_quisk directory (inside "ArduinoCode") in the repository.
+The arduino will need to be flashed with the files found inside the openradio_quisk directory (under "ArduinoCode") in the repository.
 
 Optionally if you want to mess around with the schematic and pcb or the simulations install the following software.
 
