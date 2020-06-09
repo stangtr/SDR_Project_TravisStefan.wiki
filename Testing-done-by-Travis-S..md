@@ -20,19 +20,19 @@ I tested Q_LO and I_LO again later, simulating a 670 kHz Clk0 signal with all of
 After going through all of the work to test the divide-by-4 D Flip-Flop counter circuit as stated above, I checked again to make sure that the pins of the oscillator were not bridged with solder. I found that the SDA and SCL pins were bridged and fixed that as well as moved the other pull-up resistor to the back of the board where it was easier to make a connection. I tried to test the oscillator again, but got nothing out because there was too much load on the Arduino and it shut off the SDA and SCL signals to the Si5351 IC.
 
 ### Strange Oscillator Frequency:
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/StrangeOscillatorWaveform.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_TravisS/StrangeOscillatorWaveform.jpg]]
 
 ### Q_LO, No Jumper:
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/Q_LO_NoJumper.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_TravisS/Q_LO_NoJumper.jpg]]
 
 ### Q_LO, With Jumper:
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/Q_LO_withJumper.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_TravisS/Q_LO_withJumper.jpg]]
 
 ### I_LO, No Jumper:
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/I_LO_NoJumper.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_TravisS/I_LO_NoJumper.jpg]]
 
 ### I_LO, With Jumper:
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/I_LO_WithJumper.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_TravisS/I_LO_WithJumper.jpg]]
 
 
 ## Testing Board Currents and Voltages
