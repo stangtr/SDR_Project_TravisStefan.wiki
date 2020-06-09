@@ -7,13 +7,13 @@ Quisk: https://pypi.org/project/quisk/
 
 The arduino will need to be flashed with the files found inside the openradio_quisk directory (under "ArduinoCode") in the repository.
 
-Optionally if you want to mess around with the schematic and pcb or the simulations install the following software.
+Optionally if you want to mess around with the schematic and PCB or the simulations, install the following software:
 
-### Schematic and PCB:
+### Schematic and PCB
 
 KiCad: https://kicad-pcb.org/
 
-### Simulations:
+### Simulations
 
 LTSpice: https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
 
