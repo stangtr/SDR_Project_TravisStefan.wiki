@@ -1,0 +1,10 @@
+## Band-Pass Filter (BPF)
+I tested the BPF for frequencies from 535 kHz to 1605 kHz (the AM radio frequency range) with a 38.4 mV<sub>p-p</sub> input signal to the board. While I did not actually calculate the drop off or attenuation due to the BPF design, I observed that when comparing the input voltage to the output voltage there was no drop at the middle frequency of 1000 kHz. There was a small amount of drop at the edge frequencies, as this is what happens with a BPF designed around a specific frequency range. There was little to no signal drop in the circuitry after the BPF.
+
+## Voltage Smoothing
+I tested the difference in voltage between the “5V” pin of the Arduino and the smoothed output voltage. The Arduino’s “5V” pin had an actual output voltage of about 4.7 volts, while the voltage after the smoothing circuit was at about 4.2 volts. The 4.2 volts on the output was noticeably smoother than the input 4.7 volts when observed on the oscilloscope. One strange thing that I noticed later is that the “3.3V” of the Arduino is connected to pin 1 of the BJT, which I found to be my mistake (discussed in a closed issue) and fixed so that things will connect correctly on the next revision of the PCB when re-routed completely.
+
+I later tested the voltage smoothing circuit after cutting the trace that connected to the "3.3V" pin of the Arduino and found the voltage to be about 4.3 volts. When looking at the signal smoothness, it seemed that the "5V" was smoother than the "4.3V" smoothed signal. This could be due to more issues with the traces for the "4.3V_S" and "3.3V" buses being connected (as discussed in a closed issue).
+
+## Si5351 Oscillator
+Since I forgot to add the pull-up resistors in my initial schematic and PCB design, I had to add 2.2 k&#937; resistors from the 3.3 volt source to those pins.
