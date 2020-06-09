@@ -1,5 +1,6 @@
 ## Project Description
 
+The main design focus for this receiver board is to take a signal into an antenna, throw it through a band pass filter, then a mixer with a local oscillator frequency to translate the incoming frequencies down to the 0Hz to 96kHz frequency range to be picked up by the sound card and processed by quisk.
 
 
 ## Block Diagram
