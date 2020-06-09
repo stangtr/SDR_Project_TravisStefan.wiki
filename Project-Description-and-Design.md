@@ -39,4 +39,5 @@ This oscillator is one of the cheaper oscillators available and can use an inexp
 
 ### Reference Voltages
 Ref_2.5 is the reference voltage for the instrumentation amplifiers (aka, offset for the input signal).
+
 GND_2.5 is the offset for the signal going into the multiplexer.
