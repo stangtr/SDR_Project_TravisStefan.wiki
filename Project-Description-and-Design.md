@@ -29,7 +29,7 @@ The gain for the instrumentation amplifiers is controlled by a single resistor w
 This cuts off any frequencies that are above the frequency supported by our sound card.
 
 ### Multiplexer
-The multiplexer needs to be able to switch fast enough. It also need to be able to work as a demultiplexer, which is how it is wired in this project. Generally, this means that you need a multiplexer with analog instead of digital switching. The multiplexer switching is controlled by the output signals of the D Flip-Flop divide-by-4 circuit, I_LO and Q_LO.
+The multiplexer needs to be able to switch fast enough. It also need to be able to work as a demultiplexer, which is how it is wired in this project. Generally, this means that you need a multiplexer with analog instead of digital switching. The multiplexer switching is controlled by the output signals of the D Flip-Flop divide-by-4 circuit, I_LO and Q_LO. The oscillator, D Flip-Flops, and multiplexer all work together as a Tayloe Mixer.
 
 ### D Flip-Flop Divide-by-4 Circuit
 This circuit is a Johnson counter that divides the output clock signal of the Si5351 oscillator. The outputs I_LO and Q_LO on the schematic connect to 1Q and *2Q, respectively. These signals control the demultiplexer switching as stated above.
