@@ -9,12 +9,31 @@ I later tested the voltage smoothing circuit after cutting the trace that connec
 ## Si5351 Oscillator and D Flip-Flop Divide-by-4 Circuit
 Since I forgot to add the pull-up resistors in my initial schematic and PCB design, I had to add 2.2 k&#937; resistors from the 3.3 volt source to those pins. Once I had the pull-up resistors in place, I used the test program for controlling the oscillator. I probed “Clk0” and the SCL and SDA pins, but the signal was not what it was supposed to be. I had a strange waveform (shown below) that was identical on most of the pins, and the crystal also didn’t output the 25 MHz that I was expecting. These issues could have been caused by trying to solder the pins for too long and frying the IC as well as a short between two of the legs, which I noticed later.
 
+<sup>*See the picture below of the oscillator frequency as discussed in the above paragraph.</sup>
+
 I was under the impression that the IC was damaged from the previous testing, so my next option was to use the signal generator to output an equivalent Clk0 signal to simulate a functional Si5351 oscillator. This gave mixed results. I used the signal generator to send a signal to the Clk0 line on the board that was 1.44 MHz with a 1.5 volt amplitude and a 1.6 volt offset. After doing several tests, I found that if I removed the jumper that connected the Arduino ground to the board’s ground plane, I got signals from the divide-by-4 D Flip-Flop counter circuit on Q_LO and I_LO that I expected—360kHz on each which is 1.44 MHz divided by 4. This was the only case for which I was able to get proper signals on Q_LO and I_LO, though.
 
 I tested Q_LO and I_LO again later, simulating a 670 kHz Clk0 signal with all of the component ground jumpers connected (aux., Arduino, signal input). I decided to see if there was a difference with the voltage smoother circuit bypass jumper connected and disconnected. I found that if the jumper was disconnected Q_LO was the Clk0 frequency divided by 3 which didn’t make sense. With the jumper connected, Q_LO was the Clk0 frequency divided by 2! This was all very strange and I was confused. I tested I_LO and found that the frequency was always the Clk0 frequency divided by 2, but the amplitude was higher with the jumper connected, which now makes a little more sense as slightly more voltage was supplied with the jumper connected.
-<sub>*See below pictures of the Q_LO and I_LO frequencies as discussed in the above paragraph.</sub>
+
+<sup>*See below pictures of the Q_LO and I_LO frequencies as discussed in the above paragraph.</sup>
 
 After going through all of the work to test the divide-by-4 D Flip-Flop counter circuit as stated above, I checked again to make sure that the pins of the oscillator were not bridged with solder. I found that the SDA and SCL pins were bridged and fixed that as well as moved the other pull-up resistor to the back of the board where it was easier to make a connection. I tried to test the oscillator again, but got nothing out because there was too much load on the Arduino and it shut off the SDA and SCL signals to the Si5351 IC.
+
+### Strange Oscillator Frequency:
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/StrangeOscillatorWaveform.jpg]]
+
+### Q_LO, No Jumper:
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/Q_LO_NoJumper.jpg]]
+
+### Q_LO, With Jumper:
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/Q_LO_withJumper.jpg]]
+
+### I_LO, No Jumper:
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/I_LO_NoJumper.jpg]]
+
+### I_LO, With Jumper:
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages/I_LO_WithJumper.jpg]]
+
 
 ## Testing Board Currents and Voltages
 Using a multi-meter, I measured all of the currents on the resistors on the board. All of these had very low current running through them—about 0.4 milliamps (mA) or less, even to almost 0. When I tested the current through the transistor it was quite high compared to the other measured current at about 16 mA from the 3.3V pin on the Arduino to pin 1 on the transistor (Yes, they were accidentally hooked directly together. More on that after this.) and the same from the 5V Arduino pin to pin 3 on the transistor. This seemed very high. My professor told me to measure the resistance from the 4.3V smoothing test point to the 3.3V pin on the Arduino and it was 0 ohms, which means that they were directly connected. I noticed this earlier on, but since I followed the connection lines when routing the PCB in KiCad I didn’t think about it too much.
