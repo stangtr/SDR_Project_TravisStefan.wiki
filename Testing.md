@@ -7,4 +7,5 @@ I tested the difference in voltage between the “5V” pin of the Arduino and t
 I later tested the voltage smoothing circuit after cutting the trace that connected to the "3.3V" pin of the Arduino and found the voltage to be about 4.3 volts. When looking at the signal smoothness, it seemed that the "5V" was smoother than the "4.3V" smoothed signal. This could be due to more issues with the traces for the "4.3V_S" and "3.3V" buses being connected (as discussed in a closed issue).
 
 ## Si5351 Oscillator
-Since I forgot to add the pull-up resistors in my initial schematic and PCB design, I had to add 2.2 k&#937; resistors from the 3.3 volt source to those pins.
+Since I forgot to add the pull-up resistors in my initial schematic and PCB design, I had to add 2.2 k&#937; resistors from the 3.3 volt source to those pins. Once I had the pull-up resistors in place, I used the test program for controlling the oscillator. I probed “Clk0” and the SCL and SDA pins, but the signal was not what it was supposed to be. I had a strange waveform (shown below) that was identical on most of the pins, and the crystal also didn’t output the 25 MHz that I was expecting. These issues could have been caused by trying to solder the pins for too long and frying the IC as well as a short between two of the legs, which I noticed later.
+
