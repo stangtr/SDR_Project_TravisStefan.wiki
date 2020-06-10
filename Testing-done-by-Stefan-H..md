@@ -4,6 +4,7 @@ Since I found out from Travis that the oscillator IC had too much voltage connec
 
 With the arduino plugged into the oscilloscope USB port for power. Using my car radio, I found serveral AM radio stations I chose to look at 620kHz. To do so I set the signal generator to output a square wave with amplitude of 1.5V and an offset of 1.5V, so there is no negative voltage, at about 4 times the frequency we want to see within 10kHz of the desired frequency. 
 
+![](https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_StefanH/SigGenOut.jpg)
 
 I then was able to verify that the divide by 4 circuit was working properly, as shown by the picture on the right.
 
