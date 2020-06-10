@@ -10,4 +10,6 @@ I then was able to verify that the divide by 4 circuit was working properly, as 
 
 ![](https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_StefanH/DivideBy4.jpg)
 	
-Lastly I looked at the output, I found out my op amp IC (LM358DR) was terribly soldered and needed some resoldering. After I fixed that, the output still looked terrible. At this time I am still not sure what is the cause of this. The expected output is two waveforms offset by 90o, but instead I just get noise.
+Lastly I looked at the output, I found out my op amp IC (LM358DR) was terribly soldered and needed some resoldering. After I fixed that, the output still looked terrible. At this time I am still not sure what is the cause of this. The expected output is two waveforms offset by 90<sup>o</sup>, but instead I just get noise.
+
+![](https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/OscilloscopeImages_StefanH/OutputV2.jpg)
