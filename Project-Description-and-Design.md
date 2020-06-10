@@ -25,9 +25,7 @@ Using a transistor, resistor, and a capacitor we can mimic a super capacitor (wi
 ### Instrumentation Amplifiers
 The reason we used instrumentation amplifiers because they have a low input current draw which doesn't attenuate the input signal. This means that we can have a smaller input signal from the antenna, which is ideal for using an antenna to pick up a signal to input to the board.
 
-According to our LTSpice simulation, the gain is 281.
-
-The gain for the instrumentation amplifiers is controlled by a single resistor which is easy to change out if need be, since it is a through-hole part.
+The gain for the instrumentation amplifiers is controlled by a single resistor which is easy to change out if need be, since it is a through-hole part. According to our LTSpice simulation, the gain is 281.
 
 ### Active Low-Pass Filter (Op Amp)
 This cuts off any frequencies that are above the frequency supported by our sound card.
