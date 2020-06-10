@@ -41,6 +41,6 @@ Using a multi-meter, I measured all of the currents on the resistors on the boar
 As mentioned above, the 3.3V Arduino pin was connected directly to pin 1 on the transistor. When looking at the schematic, it didn’t make sense that it should be routed that way, as it was connected to a different label and therefore bus line for voltage out of the transistor. This should NOT be connected like this. I made the mistake of creating a power symbol with the name “4.3V_S” for the smoothed voltage after the smoothing circuit, which still had the 3.3V global label. That is why KiCad had me route pin 1 of the transistor to the 3.3V pin of the Arduino. (This issue was addressed in an issue that has been fixed and closed.)
 
 ### Board Pictures
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/ReceiverTop.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/ReceiverTop_TravisS.jpg]]
 
-[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/ReceiverBottom.jpg]]
+[[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/ReceiverBottom_TravisS.jpg]]
