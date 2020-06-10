@@ -17,6 +17,8 @@ The control section is composed of the Arduino communicating with Quisk through 
 ### Band-Pass Filter
 We chose to use a third-order series-first band-pass filter (BPF) instead of a parallel-first BPF since the parallel-first BPF is more complicated for offsetting the input signal. The series-first BPF doesn't affect the input signal, so the only thing to do before the signal enters the demultiplexer is to offset it.
 
+In designing the BPF, the actual cutoff frequencies were 460 kHz and 1800 kHz. It follows a series-first third-order Butterworth design.
+
 ### Voltage Smoothing:
 Using a transistor, resistor, and a capacitor we can mimic a super capacitor (with slight voltage drop) so that the input voltage is less noisy. This will be a more stable supply voltage for the op amps which results in a cleaner, more even output signal.
 
