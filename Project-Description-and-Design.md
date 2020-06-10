@@ -6,7 +6,7 @@ The main design focus for this receiver board is to take a signal into an antenn
 ## Block Diagram
 [[https://github.com/stangtr/SDR_Project_TravisStefan/blob/master/Images/BlockDiagram.png]]
 
-The signal first goes through an external USB sound card with a standard auxiliary 3-pole microphone input before going to the computer.
+The signal first goes through an external USB sound card with a standard auxiliary 3-pole microphone (stereo) input before going to the computer.
 
 The control section is composed of the Arduino communicating with Quisk through the computer for tuning the oscillator to the correct frequency.
 
