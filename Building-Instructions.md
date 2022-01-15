@@ -11,7 +11,7 @@ Optionally if you want to mess around with the schematic and PCB or the simulati
 
 ### Schematic and PCB
 
-KiCad: https://kicad-pcb.org/
+KiCad: https://www.kicad.org
 
 ### Simulations
 
